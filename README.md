@@ -78,3 +78,15 @@
 - [x] 完成三題反思
 - [x] 完成800字切塊比較實驗
 
+
+### Week 13: LLM API Check
+
+- [x] 完成 Groq API Key 申請
+- [x] 安裝 openai 與 python-dotenv
+- [x] 完成 .env 與 .gitignore 安全設定
+- [x] 完成語言模型 API 連線測試
+- [x] 完成兩題校規問答測試
+- [x] 完成實驗反思
+- [x] 產出 week13_api_check.json
+
+實驗結果：兩題問答中一題正確、一題錯誤，正確率為 50%，顯示導入 RAG 的必要性。
